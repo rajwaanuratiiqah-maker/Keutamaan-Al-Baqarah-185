@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Baqarah 185 - Tadabbur Visual</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #00b894;
+            --bg: #f4f7f6;
+            --text: #2d3436;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: var(--text);
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+            max-width: 850px;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Pesan Waktu Otomatis */
+        #time-greeting {
+            background: #e6fff9;
+            color: #00896f;
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-bottom: 25px;
+        }
+
+        .surah-name {
+            font-weight: 700;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 1.2rem;
+        }
+
+        .arabic {
+            font-family: 'Amiri', serif;
+            font-size: 2.4rem;
+            direction: rtl;
+            line-height: 2;
+            margin: 30px 0;
+            color: #1e272e;
+        }
+
+        .audio-player {
+            margin: 20px 0 40px;
+            background: #f1f2f6;
+            padding: 15px;
+            border-radius: 60px;
+        }
+
+        audio {
+            width: 100%;
+            max-width: 450px;
+            height: 40px;
+        }
+
+        .translation {
+            font-style: italic;
+            line-height: 1.8;
+            color: #636e72;
+            border-top: 1px solid #eee;
+            padding-top: 30px;
+            font-size: 1.05rem;
+        }
+
+        .explanation-grid {
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: left;
+        }
+
+        .exp-item {
+            background: #fafafa;
+            padding: 20px;
+            border-radius: 15px;
+            border-bottom: 3px solid var(--primary);
+        }
+
+        .exp-item h4 {
+            margin: 0 0 10px 0;
+            color: var(--primary);
+        }
+
+        .exp-item p {
+            font-size: 0.9rem;
+            margin: 0;
+            color: #555;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div id="time-greeting">Memuat sapaan...</div>
+
+    <div class="surah-name">Al-Baqarah: 185</div>
+    
+    <div class="arabic">
+        شَهْرُ رَمَضَانَ الَّذِي أُنْزِلَ فِيهِ الْقُرْآنُ هُدًى لِلنَّاسِ وَبَيِّنَاتٍ مِنَ الْهُدَىٰ وَالْفُرْقَانِ ۚ فَمَنْ شَهِدَ مِنْكُمُ الشَّهْرَ فَلْيَصُمْهُ ۖ وَمَنْ كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ وَلِتُكْمِلُوا الْعِدَّةَ وَلِتُكَبِّرُوا اللَّهَ عَلَىٰ مَا هَدَاكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ
+    </div>
+
+    <div class="audio-player">
+        <audio controls>
+            <source src="https://everyayah.com/data/Alafasy_128kbps/002185.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="translation">
+        "Bulan Ramadan adalah (bulan) yang di dalamnya diturunkan Al-Qur'an, sebagai petunjuk bagi manusia dan penjelasan-penjelasan mengenai petunjuk itu serta pembeda (antara yang hak dan yang batil)..."
+    </div>
+
+    <div class="explanation-grid">
+        <div class="exp-item">
+            <h4>Mukjizat Al-Qur'an</h4>
+            <p>Ramadan menjadi bulan termulia karena Al-Qur'an dipilih turun di waktu ini.</p>
+        </div>
+        <div class="exp-item">
+            <h4>Tiga Fungsi</h4>
+            <p>Huda (Petunjuk), Bayyinat (Penjelasan), dan Furqan (Pembeda).</p>
+        </div>
+        <div class="exp-item">
+            <h4>Kemudahan</h4>
+            <p>Islam memberikan rukhsah (keringanan) bagi yang berhalangan untuk mengganti di hari lain.</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Script untuk mengganti pesan berdasarkan waktu
+    const greetingElement = document.getElementById('time-greeting');
+    const hour = new Date().getHours();
+
+    if (hour >= 3 && hour < 6) {
+        greetingElement.innerText = "🌙 Waktu Sahur - Selamat mempersiapkan puasa.";
+    } else if (hour >= 17 && hour < 19) {
+        greetingElement.innerText = "🌇 Menjelang Berbuka - Semoga Allah menerima amal kita.";
+    } else if (hour >= 19 || hour < 3) {
+        greetingElement.innerText = "✨ Waktu Malam - Mari tadabbur Al-Qur'an dengan tenang.";
+    } else {
+        greetingElement.innerText = "📖 Mari mengawali hari dengan petunjuk-Nya.";
+    }
+</script>
+
+</body>
+</html>
